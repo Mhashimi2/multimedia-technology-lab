@@ -1,0 +1,191 @@
+{
+  "status": "passed",
+  "video_id": "AwmHb44_ouw",
+  "source": {
+    "path": "tvsum/AwmHb44_ouw.mp4",
+    "width": 540,
+    "height": 360,
+    "fps_ratio": "30000/1001",
+    "fps": 29.97002997002997,
+    "metadata_frames": 10597,
+    "decoded_frames": 10597,
+    "duration_seconds": 353.58656666666667,
+    "first_frame_pts_seconds": 0.0,
+    "last_frame_pts_seconds": 353.5532,
+    "max_time_grid_error_seconds": 1.1368683772161603e-13,
+    "decode_seconds": 7.389
+  },
+  "summary": {
+    "path": "summary.mp4",
+    "width": 540,
+    "height": 360,
+    "fps_ratio": "30000/1001",
+    "fps": 29.97002997002997,
+    "metadata_frames": 1585,
+    "decoded_frames": 1585,
+    "duration_seconds": 52.88616666666667,
+    "first_frame_pts_seconds": 0.0,
+    "last_frame_pts_seconds": 52.8528,
+    "max_time_grid_error_seconds": 1.4210854715202004e-14,
+    "decode_seconds": 1.489,
+    "streams": [
+      "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 540x360, 868 kb/s, 29.97 fps, 29.97 tbr, 30k tbn (default)"
+    ],
+    "audio_streams": 0,
+    "bytes": 5758316
+  },
+  "model": {
+    "commit": "1804176e2e8b57846beb063667448982273fca89",
+    "checkpoint": "checkpoints/tvsum.yml.0.pt",
+    "tensors": 16,
+    "hdf5_group": "video_1",
+    "fold": 0,
+    "device": "cpu",
+    "torch": "2.15.0+cpu",
+    "feature_shape": [
+      707,
+      1024
+    ]
+  },
+  "selection": {
+    "nms_threshold": 0.4,
+    "raw_proposals": 707,
+    "proposals_after_nms": 57,
+    "total_segments": 71,
+    "selected_segments": 27,
+    "selected_frames": 1585,
+    "budget_frames": 1589,
+    "used_percentage": 14.957063319807492,
+    "knapsack_value": 22502
+  },
+  "tvsum_evaluation": {
+    "annotators": 20,
+    "mean_f1": 0.6805121414324116,
+    "min_f1": 0.5063211125158028,
+    "max_f1": 0.8216761184625079
+  },
+  "checks": {
+    "exports_match_selection": true,
+    "chronological_order": true,
+    "source_timestamps_matched": 1585,
+    "source_time_base": "1/30000",
+    "dimensions_and_rate_match": true,
+    "no_audio": true,
+    "within_budget": true,
+    "representative_frames_compared": 9,
+    "maximum_preview_pixel_mean_absolute_error": 2.0122153635116597
+  },
+  "representative_frames": [
+    {
+      "source_frame": 88,
+      "summary_frame": 88,
+      "source_seconds": 2.9362666666666666,
+      "summary_seconds": 2.9362666666666666,
+      "pixel_mean_absolute_error": 1.503784293552812
+    },
+    {
+      "source_frame": 1762,
+      "summary_frame": 264,
+      "source_seconds": 58.79206666666667,
+      "summary_seconds": 8.8088,
+      "pixel_mean_absolute_error": 1.0617935528120714
+    },
+    {
+      "source_frame": 3278,
+      "summary_frame": 440,
+      "source_seconds": 109.37593333333334,
+      "summary_seconds": 14.681333333333333,
+      "pixel_mean_absolute_error": 1.295471536351166
+    },
+    {
+      "source_frame": 3549,
+      "summary_frame": 616,
+      "source_seconds": 118.4183,
+      "summary_seconds": 20.553866666666668,
+      "pixel_mean_absolute_error": 1.1348319615912208
+    },
+    {
+      "source_frame": 4628,
+      "summary_frame": 792,
+      "source_seconds": 154.42093333333332,
+      "summary_seconds": 26.4264,
+      "pixel_mean_absolute_error": 1.2551337448559672
+    },
+    {
+      "source_frame": 5612,
+      "summary_frame": 968,
+      "source_seconds": 187.25373333333334,
+      "summary_seconds": 32.29893333333333,
+      "pixel_mean_absolute_error": 1.6208230452674897
+    },
+    {
+      "source_frame": 6441,
+      "summary_frame": 1144,
+      "source_seconds": 214.9147,
+      "summary_seconds": 38.17146666666667,
+      "pixel_mean_absolute_error": 2.0122153635116597
+    },
+    {
+      "source_frame": 8208,
+      "summary_frame": 1320,
+      "source_seconds": 273.8736,
+      "summary_seconds": 44.044000000000004,
+      "pixel_mean_absolute_error": 1.1031052812071331
+    },
+    {
+      "source_frame": 8974,
+      "summary_frame": 1496,
+      "source_seconds": 299.4324666666667,
+      "summary_seconds": 49.916533333333334,
+      "pixel_mean_absolute_error": 0.8423079561042524
+    }
+  ],
+  "input_sha256": {
+    "tvsum/AwmHb44_ouw.mp4": "82ecca1de0363253060bb3c19e2f5dbd4080bfc0cd790db23c3e73ffd76a602f",
+    "tvsum/ydata-tvsum50-info.tsv": "162e37e5d027d293d5e7877aa0b7fdac417a2e7c077b95a159334717202ea59d",
+    "features/eccv16_dataset_tvsum_google_pool5.h5": "ec9cbcc715887d30ba2ad46764cb810f07eb6d6241e96c0eac5fca51d398228b",
+    "checkpoints/tvsum.yml.0.pt": "78fdfe7e43809dc2f39a927f6797461854ca6f56669c02bfe99789d7d1ca89fc"
+  },
+  "ffmpeg_export_command": [
+    "<venv>/Lib/site-packages/imageio_ffmpeg/binaries/ffmpeg-win-x86_64-v9.0.2.exe",
+    "-hide_banner",
+    "-nostdin",
+    "-nostats",
+    "-loglevel",
+    "info",
+    "-y",
+    "-i",
+    "resources/tvsum/AwmHb44_ouw.mp4",
+    "-map",
+    "0:v:0",
+    "-an",
+    "-vf",
+    "select=between(n\\,0\\,32)+between(n\\,33\\,63)+between(n\\,64\\,101)+between(n\\,593\\,685)+between(n\\,1693\\,1727)+between(n\\,1728\\,1758)+between(n\\,1759\\,1786)+between(n\\,1787\\,1857)+between(n\\,2462\\,2522)+between(n\\,3259\\,3331)+between(n\\,3427\\,3466)+between(n\\,3467\\,3523)+between(n\\,3524\\,3599)+between(n\\,4144\\,4213)+between(n\\,4214\\,4266)+between(n\\,4626\\,4646)+between(n\\,4951\\,5035)+between(n\\,5170\\,5234)+between(n\\,5605\\,5698)+between(n\\,5917\\,5947)+between(n\\,6383\\,6468)+between(n\\,6640\\,6694)+between(n\\,8115\\,8184)+between(n\\,8185\\,8246)+between(n\\,8489\\,8552)+between(n\\,8901\\,8972)+between(n\\,8973\\,9062),showinfo=checksum=0,settb=1/30000,setpts=N*1001",
+    "-fps_mode",
+    "cfr",
+    "-r",
+    "30000/1001",
+    "-c:v",
+    "libx264",
+    "-crf",
+    "18",
+    "-preset",
+    "fast",
+    "-pix_fmt",
+    "yuv420p",
+    "-movflags",
+    "+faststart",
+    "results/.step2-vuyfia4h/summary.mp4"
+  ],
+  "matplotlib_version": "3.11.2",
+  "elapsed_seconds": {
+    "input_validation": 7.916,
+    "model_loading": 0.143,
+    "inference": 0.289,
+    "postprocessing_and_f1": 0.007,
+    "encoding": 15.672,
+    "export_verification": 2.475,
+    "figures": 4.095,
+    "total": 30.609
+  }
+}

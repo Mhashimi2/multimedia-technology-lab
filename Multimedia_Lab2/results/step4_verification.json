@@ -1,0 +1,116 @@
+{
+  "submission_zip": "Multimedia_Lab2_submission.zip",
+  "zip_size_bytes": 51591,
+  "zip_sha256": "2283467a6a3decaebd0a72433ca9076b07cc1f8f2b22a01350b15343e8dccd60",
+  "packaged_files": 22,
+  "protected_working_files": 183,
+  "protected_working_aggregate_sha256": "cd615ad0e96c9218d033b624711ebf54be030c0046aed2f87fa94fc4564fcfdc",
+  "unchanged_upstream_source_and_license_files": 9,
+  "working_zip_and_extracted_sha256": {
+    "README.txt": "bbed090370d2043cc43a7ad6a0e727ce83aa952a8c1adf511f38d89d2d4bbb82",
+    "requirements.txt": "4b612cc719d7e564cd35d66a354140567d8f3036f2da830cd1d298845f6e2bb0",
+    "scripts/__init__.py": "092d2fd80cb757087c2addf0a2ea43681b4bdf68dd820f38e7bd560c59bb99d5",
+    "scripts/extract_features.py": "c46abe9c37498c9ec8e0ec52ac8de6c2a4fe463aa8c028cf14adba103f62d581",
+    "scripts/prepare_dataset.py": "bd721260a820615d5f34513cc117086f0e1a224e752166893aea4c33ac5d97cf",
+    "scripts/resources.py": "26ef83e9bcadff7d0499e85d72e508ec6eaa2d8f6b41ef472badbbef0e018ca2",
+    "scripts/retrieval_figures.py": "0bf21eba3cb788505c078e18656ea7d7589d3033629d37bf1973c29b31ada709",
+    "scripts/retrieve_videos.py": "e162cb1bf790bccff515d0219798db295a390eabf888442f06416ab70cdc545f",
+    "scripts/segments.py": "0a19d9ef56522261839cdab263fa6bb40a7b7cd2a1035ca224b98c55c87e7f73",
+    "scripts/verify_visil.py": "76d4dd0dd284f3533da98dcb61f2d11c153eb89d34f8d575d9faf9632e44fe29",
+    "scripts/video_io.py": "4ac644b710bd47de4de8d2a9d83e97fc5fec3a890b9849aeb24e588085169e2b",
+    "scripts/visil_tf/LICENSE": "0ed0791c20299c91c2ea21c623bcc76a989da61ea572a5c9aed3d035686c2f8d",
+    "scripts/visil_tf/__init__.py": "7186430694837b582dbc88ed3492300f0941d2c3243a6e42304e7d3f24ab3a63",
+    "scripts/visil_tf/model/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "scripts/visil_tf/model/layers.py": "2f2671952f670408077433775c1c08f1283e31abf89029bbcb523a871f5e8182",
+    "scripts/visil_tf/model/nets/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "scripts/visil_tf/model/nets/resnet_utils.py": "97b5fed59c89e16e63da1c35c8764361da8ec1f23c696045f821b1ff1df3bedc",
+    "scripts/visil_tf/model/nets/resnet_v1.py": "ce63151b00c13e97742810f5770fd6ddce17f0b13d42adc1564ed62d943351fa",
+    "scripts/visil_tf/model/nets/vgg_preprocessing.py": "5bee1d7fdc03e25b34ca11cef5c66f8a331ac7021eb5fe68782e58c0826ae30a",
+    "scripts/visil_tf/model/similarity.py": "3e80b46905b8575c908c1214c340f66c59c280ecd3300bbf0fc26cdf3429df40",
+    "scripts/visil_tf/model/visil.py": "5b43d056a39a7004c3d576f78030be682d1ee911ae261d87296eeb7ec127413a",
+    "video_retrieval_lab2_final.py": "90c15143147bf67bfa35077ac5768c8230b30b4d2f7acbce8df1ea847c07d94c"
+  },
+  "clean_test": {
+    "python": "3.7.9",
+    "tensorflow": "1.15.0",
+    "numpy": "1.18.5",
+    "pillow": "9.5.0",
+    "ffmpeg": "4.2.2",
+    "dependency_install": "Clean venv, pip install -r requirements.txt with cached wheels",
+    "asset_install": "Verified local TVSum and ViSiL archives in their documented manual paths",
+    "readme_commands_and_wall_seconds": [
+      {
+        "command": "python -m venv .venv",
+        "seconds": 33.928
+      },
+      {
+        "command": ".\\.venv\\Scripts\\python.exe -m pip install -r requirements.txt",
+        "seconds": 303.965
+      },
+      {
+        "command": ".\\.venv\\Scripts\\python.exe -B -m scripts.prepare_dataset",
+        "seconds": 312.37
+      },
+      {
+        "command": ".\\.venv\\Scripts\\python.exe -B -m scripts.verify_visil",
+        "seconds": 39.651
+      },
+      {
+        "command": ".\\.venv\\Scripts\\python.exe -B -m scripts.extract_features",
+        "seconds": 101.3
+      },
+      {
+        "command": ".\\.venv\\Scripts\\python.exe -B video_retrieval_lab2_final.py",
+        "seconds": 46.865
+      },
+      {
+        "command": ".\\.venv\\Scripts\\python.exe -B video_retrieval_lab2_final.py --query data/clips/candidates/C01.mp4",
+        "seconds": 23.149
+      }
+    ],
+    "source_videos": 50,
+    "query_clips": 10,
+    "candidate_clips": 30,
+    "clip_sha256_checks_passed": 40,
+    "pip_check": "No broken requirements found",
+    "sampled_frames": 460,
+    "saved_feature_files_with_identical_arrays_and_metadata": 40,
+    "matching_data_csvs": [
+      "sources.csv",
+      "queries.csv",
+      "candidates.csv",
+      "sampled_frames.csv",
+      "relevance.csv"
+    ],
+    "matching_result_csvs": [
+      "scores.csv",
+      "top3.csv",
+      "relevance.csv",
+      "evaluation.csv",
+      "individual_top3.csv"
+    ],
+    "matching_png_files": 14,
+    "benchmark_pairs": 300,
+    "top3_hits": 10,
+    "top3_hit_rate": 1.0,
+    "rank_one_matches": 10,
+    "Q01_C01_similarity": 0.8922321200370789,
+    "feature_extraction_seconds": 100.152,
+    "pair_scoring_seconds": 1.529,
+    "benchmark_seconds": 44.836,
+    "individual_query": "C01.mp4",
+    "individual_top3": [
+      "C02",
+      "C29",
+      "C09"
+    ],
+    "individual_viewer_launch": "Accepted by the default Windows image viewer"
+  },
+  "download_checks": {
+    "TVSum": "HTTP 206 first and last 65536 bytes; full SHA-256 verified with cached middle",
+    "ViSiL": "HTTP 206 first and last 65536 bytes; full SHA-256 verified with cached middle",
+    "retries_and_cross_invocation_resume": "4 attempts, then a second invocation resumed at byte 3",
+    "server_without_range_support": "HTTP 200 restarted a partial transfer",
+    "integrity_rejection": "Rejected wrong SHA-256 for a file of the expected size"
+  }
+}

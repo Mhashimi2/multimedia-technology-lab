@@ -1,0 +1,105 @@
+{
+  "pairs": 300,
+  "cached_query_features": 10,
+  "cached_candidate_features": 30,
+  "successful_queries": 10,
+  "total_queries": 10,
+  "hit_rate_at_3": 1.0,
+  "rank_one_matches": 10,
+  "scoring_seconds": 1.554,
+  "wall_seconds": 34.242,
+  "reference_pair_check": {
+    "query_id": "Q01",
+    "candidate_id": "C01",
+    "absolute_score_difference": 0.0,
+    "max_absolute_regional_chamfer_difference": 2.9802322387695312e-08
+  },
+  "shared_heatmap_scale": [
+    0.0,
+    0.25
+  ],
+  "cases": [
+    {
+      "query_id": "Q01",
+      "candidate_id": "C01",
+      "description": "Successful retrieval",
+      "rank": 1,
+      "score": 0.8922321200370789,
+      "relevant": 1,
+      "figure": "similarity/successful_match.png",
+      "relationship": "visual_match",
+      "frame_chamfer_shape": [
+        10,
+        12
+      ],
+      "temporal_cnn_shape": [
+        2,
+        3
+      ],
+      "regional_similarity_range": [
+        0.034739769995212555,
+        0.2172861248254776
+      ],
+      "strongest_query_and_candidate_clip_times_s": [
+        4.0,
+        1.0
+      ],
+      "aligned_mean": 0.20238833129405975,
+      "other_pairs_mean": 0.09972803294658661
+    },
+    {
+      "query_id": "Q04",
+      "candidate_id": "C04",
+      "description": "Labeled match",
+      "rank": 1,
+      "score": 0.8772257566452026,
+      "relevant": 1,
+      "figure": "similarity/comparison_match.png",
+      "relationship": "visual_match",
+      "frame_chamfer_shape": [
+        10,
+        12
+      ],
+      "temporal_cnn_shape": [
+        2,
+        3
+      ],
+      "regional_similarity_range": [
+        0.04589099436998367,
+        0.22511285543441772
+      ],
+      "strongest_query_and_candidate_clip_times_s": [
+        9.009,
+        6.006
+      ],
+      "aligned_mean": 0.2034369558095932,
+      "other_pairs_mean": 0.12964046001434326
+    },
+    {
+      "query_id": "Q04",
+      "candidate_id": "C14",
+      "description": "Closest distractor",
+      "rank": 2,
+      "score": 0.7733046412467957,
+      "relevant": 0,
+      "figure": "similarity/distractor.png",
+      "relationship": "same_source_nonoverlap",
+      "frame_chamfer_shape": [
+        10,
+        12
+      ],
+      "temporal_cnn_shape": [
+        2,
+        3
+      ],
+      "regional_similarity_range": [
+        0.05320362374186516,
+        0.16356174647808075
+      ],
+      "strongest_query_and_candidate_clip_times_s": [
+        4.004,
+        8.008
+      ]
+    }
+  ]
+}

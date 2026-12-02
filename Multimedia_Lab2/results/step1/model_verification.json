@@ -1,0 +1,82 @@
+{
+  "python": "3.7.9",
+  "tensorflow": "1.15.0",
+  "numpy": "1.18.5",
+  "device": "CPU",
+  "upstream_commit": "0971e54fb8325fceb1bc9748ecbfe4c66e5dabd2",
+  "checkpoint_archive_sha256": "d235e1ce56d39782a7faf81a0713262672aeb7564b831572acc0c7a9ee8da764",
+  "pca": {
+    "sha256": "3dc87f13366506c9e9f94595408d170dc5fba938a7f4cc7b0ae34a449ca27e43",
+    "dtype": "float32",
+    "shapes": {
+      "mean": [
+        3840
+      ],
+      "d": [
+        3840
+      ],
+      "V": [
+        3840,
+        3840
+      ]
+    },
+    "positive_eigenvalues": true
+  },
+  "restored_variables_by_scope": {
+    "attention_layer": 1,
+    "resnet_v1_50": 265,
+    "video_comparator": 8
+  },
+  "restored_variables_total": 274,
+  "inputs": {
+    "Q01": {
+      "sample_times_s": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0,
+        8.0,
+        9.0
+      ],
+      "region_shape": [
+        10,
+        9,
+        3840
+      ]
+    },
+    "C01": {
+      "sample_times_s": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0,
+        8.0,
+        9.0,
+        10.0,
+        11.0
+      ],
+      "region_shape": [
+        12,
+        9,
+        3840
+      ]
+    }
+  },
+  "frame_chamfer_shape": [
+    10,
+    12
+  ],
+  "temporal_cnn_shape": [
+    2,
+    3
+  ],
+  "query_to_candidate_similarity": 0.8922321200370789
+}

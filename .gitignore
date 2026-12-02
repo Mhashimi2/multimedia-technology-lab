@@ -1,0 +1,50 @@
+# Python environments and caches
+.venv/
+.venv-*/
+venv/
+venv-*/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+
+# Local settings and temporary uploads
+.env
+.env.*
+/files/local_settings.json
+/files/uploads/
+/files/jobs/
+/uploads/
+/instance/
+Thumbs.db
+.DS_Store
+~$*.docx
+
+# Datasets, extracted features, and pretrained checkpoints
+/Multimedia_Lab1/data/
+/Multimedia_Lab1/features/
+/Multimedia_Lab1/checkpoints/
+/Multimedia_Lab2/data/
+/Multimedia_Lab2/resources/
+/Multimedia_Lab3/resources/
+*.ckpt
+*.pth
+*.pt
+*.h5
+*.safetensors
+*.part
+*.partial
+.incoming-*
+.import-*/
+
+# Generated media and scratch output
+/Multimedia_Lab3/results/.step2-*/
+/Multimedia_Lab3/results/step2/summary.mp4
+
+# Private submission material and original captures
+/Final Report/Appendix * AI Conversation.docx
+/Final Report/link.docx
+/Final Report/Screenshots/

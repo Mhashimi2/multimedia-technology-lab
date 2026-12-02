@@ -1,0 +1,7 @@
+numpy
+h5py
+opencv-python-headless
+PyYAML
+torch==2.15.0+cpu
+matplotlib>=3.9
+imageio-ffmpeg==0.8.2

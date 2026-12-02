@@ -1,0 +1,411 @@
+{
+  "status": "passed",
+  "date": "2026-11-29",
+  "submission": {
+    "archive": "Multimedia_Lab3_submission.zip",
+    "sha256": "9319abc7fe599da29008bd25bf0abe75d9f379cb286ea5b2dff32c1d63f8b120",
+    "size_bytes": 24528,
+    "member_count": 14,
+    "file_hashes": {
+      "README.txt": {
+        "working": "18c82d7a699c9646df0ba95089e52feca8ebd23894ed4d090bad02fdb2c77774",
+        "archive": "18c82d7a699c9646df0ba95089e52feca8ebd23894ed4d090bad02fdb2c77774",
+        "extracted": "18c82d7a699c9646df0ba95089e52feca8ebd23894ed4d090bad02fdb2c77774"
+      },
+      "requirements.txt": {
+        "working": "86eb9cb3c3c72c41f296b64a4cc805a531be56dc288f8832e08f0194ee794473",
+        "archive": "86eb9cb3c3c72c41f296b64a4cc805a531be56dc288f8832e08f0194ee794473",
+        "extracted": "86eb9cb3c3c72c41f296b64a4cc805a531be56dc288f8832e08f0194ee794473"
+      },
+      "video_summarization_lab3_final.py": {
+        "working": "b7ad70fc6da702c36999700eefd016688d95d045678854d3d4aa8db218f9313c",
+        "archive": "b7ad70fc6da702c36999700eefd016688d95d045678854d3d4aa8db218f9313c",
+        "extracted": "b7ad70fc6da702c36999700eefd016688d95d045678854d3d4aa8db218f9313c"
+      },
+      "scripts/__init__.py": {
+        "working": "acf1438aab9431c848de88e8fffd424ebf82162b11961163cc85976e3b3b9889",
+        "archive": "acf1438aab9431c848de88e8fffd424ebf82162b11961163cc85976e3b3b9889",
+        "extracted": "acf1438aab9431c848de88e8fffd424ebf82162b11961163cc85976e3b3b9889"
+      },
+      "scripts/prepare_resources.py": {
+        "working": "e1605c01c204a03962119875e21fedfc1fd552c7387f1f640f95a96980768f43",
+        "archive": "e1605c01c204a03962119875e21fedfc1fd552c7387f1f640f95a96980768f43",
+        "extracted": "e1605c01c204a03962119875e21fedfc1fd552c7387f1f640f95a96980768f43"
+      },
+      "scripts/verify_step1.py": {
+        "working": "35085573662d6b398a8a5af631143f0e929eb123ce395fb366d49d0a7830b39b",
+        "archive": "35085573662d6b398a8a5af631143f0e929eb123ce395fb366d49d0a7830b39b",
+        "extracted": "35085573662d6b398a8a5af631143f0e929eb123ce395fb366d49d0a7830b39b"
+      },
+      "scripts/dsnet_postprocess.py": {
+        "working": "54875a5786863221b3bb948a800ff50f01a11635258abd4afd593b066c107670",
+        "archive": "54875a5786863221b3bb948a800ff50f01a11635258abd4afd593b066c107670",
+        "extracted": "54875a5786863221b3bb948a800ff50f01a11635258abd4afd593b066c107670"
+      },
+      "scripts/summarize_video.py": {
+        "working": "b1fc23b33285adbb2414561b597c4e04585093c213b1c5cc789e5f2ba5904d86",
+        "archive": "b1fc23b33285adbb2414561b597c4e04585093c213b1c5cc789e5f2ba5904d86",
+        "extracted": "b1fc23b33285adbb2414561b597c4e04585093c213b1c5cc789e5f2ba5904d86"
+      },
+      "scripts/vendor/dsnet/LICENSE": {
+        "working": "ce7fc04fa665409abbfef562eed98dd22d9bbed07fad0202f0079b585f4c044f",
+        "archive": "ce7fc04fa665409abbfef562eed98dd22d9bbed07fad0202f0079b585f4c044f",
+        "extracted": "ce7fc04fa665409abbfef562eed98dd22d9bbed07fad0202f0079b585f4c044f"
+      },
+      "scripts/vendor/dsnet/splits/tvsum.yml": {
+        "working": "c6d160d6e13d139f856650612121d5ee9243c0b944337c59c62424563bfe912c",
+        "archive": "c6d160d6e13d139f856650612121d5ee9243c0b944337c59c62424563bfe912c",
+        "extracted": "c6d160d6e13d139f856650612121d5ee9243c0b944337c59c62424563bfe912c"
+      },
+      "scripts/vendor/dsnet/src/anchor_free/anchor_free_helper.py": {
+        "working": "4e08ce0a90f1a3ed5d08e56ff67ebf6cf0b710c14703c04aa5b54c8bb45eafbb",
+        "archive": "4e08ce0a90f1a3ed5d08e56ff67ebf6cf0b710c14703c04aa5b54c8bb45eafbb",
+        "extracted": "4e08ce0a90f1a3ed5d08e56ff67ebf6cf0b710c14703c04aa5b54c8bb45eafbb"
+      },
+      "scripts/vendor/dsnet/src/anchor_free/dsnet_af.py": {
+        "working": "5c3735031f6b37577dcad4361f8ef43bee48bef5fabd698c62a40c878675aa53",
+        "archive": "5c3735031f6b37577dcad4361f8ef43bee48bef5fabd698c62a40c878675aa53",
+        "extracted": "5c3735031f6b37577dcad4361f8ef43bee48bef5fabd698c62a40c878675aa53"
+      },
+      "scripts/vendor/dsnet/src/helpers/bbox_helper.py": {
+        "working": "249d05a8a108985bfd49408477f6734b86e77fc77bd8b2e1c66e92ea16d8e9c1",
+        "archive": "249d05a8a108985bfd49408477f6734b86e77fc77bd8b2e1c66e92ea16d8e9c1",
+        "extracted": "249d05a8a108985bfd49408477f6734b86e77fc77bd8b2e1c66e92ea16d8e9c1"
+      },
+      "scripts/vendor/dsnet/src/modules/models.py": {
+        "working": "30ec8f21d483a2d44791c684f0eafe3643aca0e11be30f5569605ce83c40956d",
+        "archive": "30ec8f21d483a2d44791c684f0eafe3643aca0e11be30f5569605ce83c40956d",
+        "extracted": "30ec8f21d483a2d44791c684f0eafe3643aca0e11be30f5569605ce83c40956d"
+      }
+    }
+  },
+  "preserved_working_files": [
+    {
+      "path": "resources/checkpoints/tvsum.yml.0.pt",
+      "size": 17315948,
+      "sha256": "78fdfe7e43809dc2f39a927f6797461854ca6f56669c02bfe99789d7d1ca89fc"
+    },
+    {
+      "path": "resources/features/eccv16_dataset_tvsum_google_pool5.h5",
+      "size": 125126256,
+      "sha256": "ec9cbcc715887d30ba2ad46764cb810f07eb6d6241e96c0eac5fca51d398228b"
+    },
+    {
+      "path": "resources/tvsum/AwmHb44_ouw.mp4",
+      "size": 19246027,
+      "sha256": "82ecca1de0363253060bb3c19e2f5dbd4080bfc0cd790db23c3e73ffd76a602f"
+    },
+    {
+      "path": "resources/tvsum/ydata-tvsum50-info.tsv",
+      "size": 5484,
+      "sha256": "162e37e5d027d293d5e7877aa0b7fdac417a2e7c077b95a159334717202ea59d"
+    },
+    {
+      "path": "results/step1_verification.json",
+      "size": 4074,
+      "sha256": "3f76b7a2d35a27c2c26bf476889ec40915356182b40dd855602a2c733adef9c1"
+    },
+    {
+      "path": "results/step2/content_assessment.md",
+      "size": 2746,
+      "sha256": "27defad2e7e3bfb3f733218660c4fb5c635607485c3c93dc7311b3c975f7b490"
+    },
+    {
+      "path": "results/step2/importance_timeline.png",
+      "size": 43712,
+      "sha256": "9915edb6633173717697a27c49c2e6f2878ef0a7f9016efcff02da3666975158"
+    },
+    {
+      "path": "results/step2/metrics.json",
+      "size": 6514,
+      "sha256": "a97f14118a635c49d912252dce20e543cce62443bab63d8c8c9e0fde3b964ecd"
+    },
+    {
+      "path": "results/step2/predictions.npz",
+      "size": 29730,
+      "sha256": "8789ed795b3f39ef806e4327f21ca7513c7ae97f2ce650664955ffe768813521"
+    },
+    {
+      "path": "results/step2/representative_frames.png",
+      "size": 2133566,
+      "sha256": "72876130055719621a55a516cb0d2a4efae857a258c5f52202d067bbe759e818"
+    },
+    {
+      "path": "results/step2/run.log",
+      "size": 1529,
+      "sha256": "032f085e84ecb1817283c50122ddd6bcc61b92c9f4a4d49f84f9d081d5a01525"
+    },
+    {
+      "path": "results/step2/selected_segments.csv",
+      "size": 2774,
+      "sha256": "4869def7eac654e0a8a2ada18ef8d87252011729fa234784e17c48d1dc954bac"
+    },
+    {
+      "path": "results/step2/summary.mp4",
+      "size": 5758316,
+      "sha256": "f1708c905feaa097c1eedf5416bbd7df934759c780dbda1381e55ab5807b2596"
+    },
+    {
+      "path": "scripts/vendor/dsnet/LICENSE",
+      "size": 1066,
+      "sha256": "ce7fc04fa665409abbfef562eed98dd22d9bbed07fad0202f0079b585f4c044f"
+    },
+    {
+      "path": "scripts/vendor/dsnet/splits/tvsum.yml",
+      "size": 15590,
+      "sha256": "c6d160d6e13d139f856650612121d5ee9243c0b944337c59c62424563bfe912c"
+    },
+    {
+      "path": "scripts/vendor/dsnet/src/anchor_free/anchor_free_helper.py",
+      "size": 2187,
+      "sha256": "4e08ce0a90f1a3ed5d08e56ff67ebf6cf0b710c14703c04aa5b54c8bb45eafbb"
+    },
+    {
+      "path": "scripts/vendor/dsnet/src/anchor_free/dsnet_af.py",
+      "size": 1441,
+      "sha256": "5c3735031f6b37577dcad4361f8ef43bee48bef5fabd698c62a40c878675aa53"
+    },
+    {
+      "path": "scripts/vendor/dsnet/src/helpers/bbox_helper.py",
+      "size": 3946,
+      "sha256": "249d05a8a108985bfd49408477f6734b86e77fc77bd8b2e1c66e92ea16d8e9c1"
+    },
+    {
+      "path": "scripts/vendor/dsnet/src/modules/models.py",
+      "size": 4177,
+      "sha256": "30ec8f21d483a2d44791c684f0eafe3643aca0e11be30f5569605ce83c40956d"
+    }
+  ],
+  "clean_test": {
+    "python_version": "3.12.14",
+    "python_architecture_bits": 64,
+    "system_site_packages": false,
+    "dependencies": {
+      "numpy": "2.5.5",
+      "h5py": "3.16.0",
+      "opencv-python-headless": "5.1.0.95",
+      "PyYAML": "6.0.4",
+      "torch": "2.15.0+cpu",
+      "matplotlib": "3.11.2",
+      "imageio-ffmpeg": "0.8.2"
+    },
+    "ffmpeg": "ffmpeg version 9.0.2-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+    "commands": [
+      "python --version",
+      "python -m venv .venv",
+      ".\\.venv\\Scripts\\python.exe -m pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu",
+      ".\\.venv\\Scripts\\python.exe -B -m scripts.prepare_resources dataset",
+      ".\\.venv\\Scripts\\python.exe -B -m scripts.prepare_resources checkpoint",
+      ".\\.venv\\Scripts\\python.exe -B video_summarization_lab3_final.py",
+      "Invoke-Item .\\results\\step2\\summary.mp4",
+      ".\\.venv\\Scripts\\python.exe -m pip check"
+    ],
+    "staged_verified_archives": [
+      {
+        "name": "tvsum50_ver_1_1.tgz",
+        "bytes": 671779858,
+        "sha256": "407d340bcd06fdc6d17374ebe6760b4a96816bcace228559c8283d9fb2520dea"
+      },
+      {
+        "name": "dsnet_datasets.zip",
+        "bytes": 185891012,
+        "sha256": "d7f42e604bde05bad4aa14c2cb4bed32f15db55965ef78f8278a874091586532"
+      },
+      {
+        "name": "pretrain_af_basic.zip",
+        "bytes": 160092350,
+        "sha256": "8941bf7973f8f896117947df7f506f1612a7e2da2bceb491f7b53bf959f67866"
+      }
+    ],
+    "installation_success": true,
+    "playback_command_success": true,
+    "pip_check_passed": true,
+    "selection": {
+      "nms_threshold": 0.4,
+      "raw_proposals": 707,
+      "proposals_after_nms": 57,
+      "total_segments": 71,
+      "selected_segments": 27,
+      "selected_frames": 1585,
+      "budget_frames": 1589,
+      "used_percentage": 14.957063319807492,
+      "knapsack_value": 22502
+    },
+    "source": {
+      "path": "tvsum/AwmHb44_ouw.mp4",
+      "width": 540,
+      "height": 360,
+      "fps_ratio": "30000/1001",
+      "fps": 29.97002997002997,
+      "metadata_frames": 10597,
+      "decoded_frames": 10597,
+      "duration_seconds": 353.58656666666667,
+      "first_frame_pts_seconds": 0.0,
+      "last_frame_pts_seconds": 353.5532,
+      "max_time_grid_error_seconds": 1.1368683772161603e-13,
+      "decode_seconds": 6.306
+    },
+    "summary": {
+      "path": "summary.mp4",
+      "width": 540,
+      "height": 360,
+      "fps_ratio": "30000/1001",
+      "fps": 29.97002997002997,
+      "metadata_frames": 1585,
+      "decoded_frames": 1585,
+      "duration_seconds": 52.88616666666667,
+      "first_frame_pts_seconds": 0.0,
+      "last_frame_pts_seconds": 52.8528,
+      "max_time_grid_error_seconds": 1.4210854715202004e-14,
+      "decode_seconds": 1.021,
+      "streams": [
+        "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 540x360, 868 kb/s, 29.97 fps, 29.97 tbr, 30k tbn (default)"
+      ],
+      "audio_streams": 0,
+      "bytes": 5758316
+    },
+    "tvsum_evaluation": {
+      "annotators": 20,
+      "mean_f1": 0.6805121414324116,
+      "min_f1": 0.5063211125158028,
+      "max_f1": 0.8216761184625079
+    },
+    "checks": {
+      "exports_match_selection": true,
+      "chronological_order": true,
+      "source_timestamps_matched": 1585,
+      "source_time_base": "1/30000",
+      "dimensions_and_rate_match": true,
+      "no_audio": true,
+      "within_budget": true,
+      "representative_frames_compared": 9,
+      "maximum_preview_pixel_mean_absolute_error": 2.0122153635116597
+    },
+    "elapsed_seconds": {
+      "input_validation": 6.923,
+      "model_loading": 0.22,
+      "inference": 0.273,
+      "postprocessing_and_f1": 0.02,
+      "encoding": 12.566,
+      "export_verification": 1.918,
+      "figures": 5.389,
+      "total": 27.317
+    },
+    "exactly_matching_prediction_arrays": 19,
+    "artifact_comparison": {
+      "summary.mp4": {
+        "original_sha256": "f1708c905feaa097c1eedf5416bbd7df934759c780dbda1381e55ab5807b2596",
+        "clean_sha256": "f1708c905feaa097c1eedf5416bbd7df934759c780dbda1381e55ab5807b2596",
+        "identical_bytes": true
+      },
+      "predictions.npz": {
+        "original_sha256": "8789ed795b3f39ef806e4327f21ca7513c7ae97f2ce650664955ffe768813521",
+        "clean_sha256": "8789ed795b3f39ef806e4327f21ca7513c7ae97f2ce650664955ffe768813521",
+        "identical_bytes": true
+      },
+      "selected_segments.csv": {
+        "original_sha256": "4869def7eac654e0a8a2ada18ef8d87252011729fa234784e17c48d1dc954bac",
+        "clean_sha256": "4869def7eac654e0a8a2ada18ef8d87252011729fa234784e17c48d1dc954bac",
+        "identical_bytes": true
+      },
+      "importance_timeline.png": {
+        "original_sha256": "9915edb6633173717697a27c49c2e6f2878ef0a7f9016efcff02da3666975158",
+        "clean_sha256": "9915edb6633173717697a27c49c2e6f2878ef0a7f9016efcff02da3666975158",
+        "identical_bytes": true,
+        "identical_pixels": true
+      },
+      "representative_frames.png": {
+        "original_sha256": "72876130055719621a55a516cb0d2a4efae857a258c5f52202d067bbe759e818",
+        "clean_sha256": "72876130055719621a55a516cb0d2a4efae857a258c5f52202d067bbe759e818",
+        "identical_bytes": true,
+        "identical_pixels": true
+      }
+    },
+    "pipeline_console_output": [
+      "Importing from local archive: resources/downloads/tvsum50_ver_1_1.tgz",
+      "Verified tvsum/ydata-tvsum50-info.tsv (5,484 bytes)",
+      "Verified tvsum/AwmHb44_ouw.mp4 (19,246,027 bytes)",
+      "Importing from local archive: resources/downloads/dsnet_datasets.zip",
+      "Verified features/eccv16_dataset_tvsum_google_pool5.h5 (125,126,256 bytes)",
+      "Importing from local archive: resources/downloads/pretrain_af_basic.zip",
+      "Verified checkpoints/tvsum.yml.0.pt (17,315,948 bytes)",
+      "Verified AwmHb44_ouw: 10,597 frames, 707 feature rows, TVSum fold 0.",
+      "NMS kept 57 of 707 proposals. Knapsack selected 27 segments and 1,585 frames.",
+      "Verified 1,585 exported frames at 30000/1001 fps and zero audio streams.",
+      "Summary retained 14.9571% of source frames. Mean TVSum F1 0.6805. Processed in 27.317 s.",
+      "Saved results in results/step2",
+      "Sent summary.mp4 to the default video app for playback.",
+      "README playback command completed.",
+      "No broken requirements found."
+    ]
+  },
+  "automatic_download_tests": {
+    "full_feature_download": {
+      "archive": "dsnet_datasets.zip",
+      "bytes": 185891012,
+      "sha256": "d7f42e604bde05bad4aa14c2cb4bed32f15db55965ef78f8278a874091586532",
+      "verified_member": "eccv16_dataset_tvsum_google_pool5.h5",
+      "member_sha256": "ec9cbcc715887d30ba2ad46764cb810f07eb6d6241e96c0eac5fca51d398228b",
+      "member_crc32": "1e29cece",
+      "elapsed_seconds": 45.398
+    },
+    "live_range_resumes": {
+      "status": "passed",
+      "elapsed_seconds": 21.109,
+      "verified_extracted_assets": 4,
+      "downloaded_bytes": 196608,
+      "completed_partial_files_removed": true,
+      "http_requests": [
+        {
+          "url": "https://people.csail.mit.edu/yalesong/tvsum/tvsum50_ver_1_1.tgz",
+          "requested_range": "bytes=671714322-671779857",
+          "status": 206,
+          "content_range": "bytes 671714322-671779857/671779858",
+          "bytes": 65536
+        },
+        {
+          "url": "https://dl.dropboxusercontent.com/s/tdknvkpz1jp6iuz/dsnet_datasets.zip",
+          "requested_range": "bytes=185825476-185891011",
+          "status": 206,
+          "content_range": "bytes 185825476-185891011/185891012",
+          "bytes": 65536
+        },
+        {
+          "url": "https://dl.dropboxusercontent.com/s/2hjngmb0f97nxj0/pretrain_af_basic.zip",
+          "requested_range": "bytes=160026814-160092349",
+          "status": 206,
+          "content_range": "bytes 160026814-160092349/160092350",
+          "bytes": 65536
+        }
+      ]
+    },
+    "live_backup_endpoint_checks": [
+      {
+        "archive": "dsnet_datasets.zip",
+        "mirror": "[upstream archive mirror]",
+        "matched_prefix_bytes": 4096
+      },
+      {
+        "archive": "pretrain_af_basic.zip",
+        "mirror": "https://www.dropbox.com/s/2hjngmb0f97nxj0/pretrain_af_basic.zip?dl=1",
+        "matched_prefix_bytes": 4096
+      }
+    ],
+    "simulated_failures": {
+      "status": "passed",
+      "byte_offsets_during_retry_and_next_run": [
+        4,
+        7,
+        7,
+        7
+      ],
+      "partial_preserved_after_exhaustion": true,
+      "fallback_after_wrong_content_range": true,
+      "http_200_full_restart": true,
+      "same_length_sha256_mismatch_rejected": true
+    }
+  },
+  "issues_encountered": [
+    "The live full feature transfer ended 147,456 bytes early in a range request. The downloader resumed at byte 184,401,920 on its retry and verified the completed archive and HDF5 member."
+  ]
+}

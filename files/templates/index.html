@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101c30">
+  <title>Multimedia Technology Lab</title>
+  <link rel="icon" href="{{ url_for('static', filename='lab-icon.svg') }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ url_for('static', filename='lab.css') }}">
+  <script src="{{ url_for('static', filename='lab.js') }}" defer></script>
+</head>
+<body>
+  {% set labs = [
+    {"key": "image", "title": "Image Retrieval", "model": "VGG16-GeM",
+     "description": "Find the five most similar images using pretrained GeM descriptors.",
+     "drop": "Drag and drop your query image", "formats": "JPG · PNG · JPEG", "accept": ".jpg,.jpeg,.png",
+     "sample": "Use sample image", "sample_name": "obj1__5.png", "run": "Retrieve images",
+     "placeholder": "Retrieval results will appear here"},
+    {"key": "video", "title": "Video Retrieval", "model": "ViSiL",
+     "description": "Find the three most similar videos and inspect their frame-to-frame similarity.",
+     "drop": "Drag and drop your query video", "formats": "MP4 · MOV · M4V · WebM", "accept": ".mp4,.mov,.m4v,.webm",
+     "sample": "Use sample video", "sample_name": "Q01.mp4", "run": "Retrieve videos",
+     "placeholder": "Retrieval results will appear here"},
+    {"key": "summary", "title": "Video Summarization", "model": "DSNet Anchor-Free",
+     "description": "Generate a video summary within 15% of the original frames.",
+     "drop": "Drag and drop your source video", "formats": "MP4 · AwmHb44_ouw.mp4 with matching TVSum features",
+     "accept": ".mp4", "sample": "Use sample video", "sample_name": "AwmHb44_ouw.mp4", "run": "Generate summary",
+     "placeholder": "Summary results will appear here"}
+  ] %}
+  <svg class="svg-library" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="icon-image" viewBox="0 0 24 24">
+      <rect x="1.75" y="8" width="15" height="13" rx="2.5"/>
+      <path d="M8 8V5.5A2.5 2.5 0 0 1 10.5 3h9A2.5 2.5 0 0 1 22 5.5v8A2.5 2.5 0 0 1 19.5 16H17"/>
+      <path d="m2.2 18 4.2-3.7a1.5 1.5 0 0 1 2 0l2.3 2 1.6-1.3a1.45 1.45 0 0 1 1.9.1l2.55 2.45"/>
+      <circle cx="12.7" cy="11.7" r=".7" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="icon-video" viewBox="0 0 24 24">
+      <rect x="2" y="3.25" width="20" height="17.5" rx="2.6"/>
+      <path d="M7 3.5v17m10-17v17M7 12h10M2.5 9h4.25m-4.25 6h4.25M17 9h4.5M17 15h4.5"/>
+    </symbol>
+    <symbol id="icon-summary" viewBox="0 0 24 24">
+      <circle cx="5.9" cy="6.8" r="2.8"/>
+      <circle cx="5.9" cy="17.2" r="2.8"/>
+      <path d="m8.2 8.45 4.1 3.1m-4.15 4.05L21.25 6m-7 7.15 7 4.85"/>
+    </symbol>
+    <symbol id="icon-upload" viewBox="0 0 24 24">
+      <path d="M4.8 17.2a7.4 7.4 0 1 1 10.9-8.1 4.9 4.9 0 0 1 4.4 8.6M12 22v-9.2m-4.1 4.1 4.1-4.1 4.1 4.1"/>
+    </symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9"/><path d="m8 12 2.65 2.65L16 9.3"/>
+    </symbol>
+    <symbol id="icon-error" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.65m0 3.35h.01"/>
+    </symbol>
+  </svg>
+
+  <main class="dashboard" data-max-upload="{{ max_upload_bytes }}">
+    <header class="masthead">
+      <p class="eyebrow">Multimedia Technology · Final Project</p>
+      <h1>Multimedia Technology Lab</h1>
+      <p class="masthead-subtitle">
+        <span class="lab-label">Image Retrieval</span> <span class="separator">·</span>
+        <span class="lab-label">Video Retrieval</span> <span class="separator">·</span>
+        <span class="lab-label">Video Summarization</span>
+      </p>
+      <div class="profile">
+        <div class="profile-frame">
+          <img class="profile-photo" src="{{ url_for('static', filename='profile.jpg') }}"
+               width="124" height="124" alt="Sayed Masowd Hashimi">
+        </div>
+        <p class="profile-name">Sayed Masowd Hashimi</p>
+      </div>
+    </header>
+
+    <div class="dashboard-body">
+      <div class="lab-tabs" role="tablist" aria-label="Multimedia labs">
+        {% for lab in labs %}
+        <button class="lab-tab" id="tab-{{ lab.key }}" type="button" role="tab"
+                aria-selected="{{ 'true' if loop.first else 'false' }}"
+                aria-controls="panel-{{ lab.key }}" tabindex="{{ '0' if loop.first else '-1' }}">
+          <svg class="icon" aria-hidden="true"><use href="#icon-{{ lab.key }}"></use></svg>
+          <span class="tab-title">{{ lab.title }}</span>
+          <span class="tab-model">{{ lab.model }}</span>
+        </button>
+        {% endfor %}
+      </div>
+
+      {% for lab in labs %}
+      <section class="workspace" id="panel-{{ lab.key }}" role="tabpanel" aria-labelledby="tab-{{ lab.key }}"
+               data-module="{{ lab.key }}" data-sample-url="{{ sample_urls[lab.key] }}"
+               data-sample-name="{{ lab.sample_name }}" data-accept="{{ lab.accept }}"
+               data-placeholder="{{ lab.placeholder }}" {% if not loop.first %}hidden{% endif %}>
+        <div class="workspace-header">
+          <div>
+            <h2 class="workspace-title" data-title="{{ lab.title }}">{{ lab.title }}</h2>
+            <p class="workspace-description">{{ lab.description }}</p>
+          </div>
+          <button class="clear-button" type="button" aria-label="Clear input and results" title="Clear input and results" hidden>×</button>
+        </div>
+
+        <div class="input-area">
+          <div class="drop-zone">
+            <svg class="icon upload-icon" aria-hidden="true"><use href="#icon-upload"></use></svg>
+            <p class="drop-title">{{ lab.drop }}</p>
+            <p class="file-types">{{ lab.formats }}</p>
+            <input type="file" accept="{{ lab.accept }}" class="file-input" tabindex="-1" hidden>
+            <div class="actions">
+              <button type="button" class="button primary browse-button">Browse files</button>
+              <button type="button" class="button secondary sample-button">{{ lab.sample }}</button>
+            </div>
+          </div>
+          <div class="input-preview" hidden>
+            <div class="preview-media"></div>
+            <p class="filename"></p>
+            <p class="preview-note" hidden></p>
+            <button type="button" class="button primary run-button">{{ lab.run }}</button>
+          </div>
+        </div>
+
+        <div class="notice" role="status" aria-atomic="true" data-tone="idle">
+          <span class="spinner" aria-hidden="true" hidden></span>
+          <svg class="icon notice-icon" aria-hidden="true" hidden><use></use></svg>
+          <span class="notice-text">{{ lab.placeholder }}</span>
+        </div>
+        <div class="results" hidden></div>
+      </section>
+      {% endfor %}
+
+      <footer class="footer">GeM · ViSiL · DSNet <span aria-hidden="true">|</span> Pretrained Deep Learning Models</footer>
+    </div>
+  </main>
+</body>
+</html>

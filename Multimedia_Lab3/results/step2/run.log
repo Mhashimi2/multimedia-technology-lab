@@ -1,0 +1,18 @@
+Verified AwmHb44_ouw: 10,597 frames, 707 feature rows, TVSum fold 0.
+NMS kept 57 of 707 proposals. Knapsack selected 27 segments and 1,585 frames.
+Verified 1,585 exported frames at 30000/1001 fps and zero audio streams.
+Summary retained 14.9571% of source frames. Mean TVSum F1 0.6805. Processed in 21.823 s.
+Saved results in results/step2
+Opened summary.mp4 with the default video player.
+Independent decoding matched every export frame with its mask and CSV source index. Pixel MAE mean 1.305723, max 2.200002 of 255.
+Saved model confidence, score reconstruction and source-index exports agree. All four input checksums and the Step 1 report are unchanged.
+Rerun with Windows Media Player Legacy specified.
+Verified AwmHb44_ouw: 10,597 frames, 707 feature rows, TVSum fold 0.
+NMS kept 57 of 707 proposals. Knapsack selected 27 segments and 1,585 frames.
+Verified 1,585 exported frames at 30000/1001 fps and zero audio streams.
+Summary retained 14.9571% of source frames. Mean TVSum F1 0.6805. Processed in 30.609 s.
+Saved results in results/step2
+Sent summary.mp4 to wmplayer.exe for playback.
+Rerun reproduced the MP4 and prediction archive byte for byte.
+Step 1 still reproduces its original verification results, apart from elapsed times.
+Observed native Windows Media Player playing summary, with the timer at 00:03 and 00:49 remaining.

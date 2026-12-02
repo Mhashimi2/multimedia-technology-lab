@@ -1,0 +1,138 @@
+SHA-256 verified: resources\downloads\visil-tensorflow-ckpt.zip
+Verified 3 extracted files in visil
+WARNING:tensorflow:From vendor/visil_tf/model/layers.py:9: The name tf.variable_scope is deprecated. Please use tf.compat.v1.variable_scope instead.
+
+WARNING:tensorflow:From vendor/visil_tf/model/layers.py:10: The name tf.get_variable is deprecated. Please use tf.compat.v1.get_variable instead.
+
+WARNING:tensorflow:From vendor/visil_tf/model/visil.py:47: The name tf.placeholder is deprecated. Please use tf.compat.v1.placeholder instead.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:From vendor/visil_tf/model/nets/vgg_preprocessing.py:249: to_float (from tensorflow.python.ops.math_ops) is deprecated and will be removed in a future version.
+Instructions for updating:
+Use `tf.cast` instead.
+WARNING:tensorflow:From vendor/visil_tf/model/nets/vgg_preprocessing.py:256: The name tf.rint is deprecated. Please use tf.math.rint instead.
+
+WARNING:tensorflow:From vendor/visil_tf/model/nets/vgg_preprocessing.py:256: to_int32 (from tensorflow.python.ops.math_ops) is deprecated and will be removed in a future version.
+Instructions for updating:
+Use `tf.cast` instead.
+WARNING:tensorflow:From vendor/visil_tf/model/nets/vgg_preprocessing.py:279: The name tf.image.resize_bilinear is deprecated. Please use tf.compat.v1.image.resize_bilinear instead.
+
+WARNING:tensorflow:From vendor/visil_tf/model/nets/resnet_utils.py:230: The name tf.GraphKeys is deprecated. Please use tf.compat.v1.GraphKeys instead.
+
+WARNING:tensorflow:From <venv>/Lib/site-packages/tensorflow_core/contrib/layers/python/layers/layers.py:1057: Layer.apply (from tensorflow.python.keras.engine.base_layer) is deprecated and will be removed in a future version.
+Instructions for updating:
+Please use `layer.__call__` method instead.
+WARNING:tensorflow:From vendor/visil_tf/model/visil.py:105: max_pooling2d (from tensorflow.python.layers.pooling) is deprecated and will be removed in a future version.
+Instructions for updating:
+Use keras.layers.MaxPooling2D instead.
+WARNING:tensorflow:From <venv>/Lib/site-packages/tensorflow_core/python/ops/resource_variable_ops.py:1630: calling BaseResourceVariable.__init__ (from tensorflow.python.ops.resource_variable_ops) with constraint is deprecated and will be removed in a future version.
+Instructions for updating:
+If using Keras pass *_constraint arguments to layers.
+WARNING:tensorflow:From scripts\verify_visil.py:30: The name tf.global_variables is deprecated. Please use tf.compat.v1.global_variables instead.
+
+WARNING:tensorflow:From vendor/visil_tf/model/visil.py:148: The name tf.global_variables_initializer is deprecated. Please use tf.compat.v1.global_variables_initializer instead.
+
+WARNING:tensorflow:From vendor/visil_tf/model/visil.py:74: The name tf.ConfigProto is deprecated. Please use tf.compat.v1.ConfigProto instead.
+
+WARNING:tensorflow:From vendor/visil_tf/model/visil.py:76: The name tf.Session is deprecated. Please use tf.compat.v1.Session instead.
+
+2026-11-29 03:47:29.014019: E tensorflow/stream_executor/cuda/cuda_driver.cc:318] failed call to cuInit: UNKNOWN ERROR (303)
+[INFO] Queries will NOT be loaded to the gpu
+[INFO] 274 layers loaded
+Q01: scored and verified 30 candidates
+Q02: scored and verified 30 candidates
+Q03: scored and verified 30 candidates
+Q04: scored and verified 30 candidates
+Q05: scored and verified 30 candidates
+Q06: scored and verified 30 candidates
+Q07: scored and verified 30 candidates
+Q08: scored and verified 30 candidates
+Q09: scored and verified 30 candidates
+Q10: scored and verified 30 candidates
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "<python>/Lib/runpy.py", line 263, in run_path
+  File "<python>/Lib/runpy.py", line 96, in _run_module_code
+  File "<python>/Lib/runpy.py", line 85, in _run_code
+  File "scripts/retrieve_videos.py", line 408, in <module>
+    main()
+  File "scripts/retrieve_videos.py", line 400, in main
+    benchmark(ffmpeg)
+  File "scripts/retrieve_videos.py", line 274, in benchmark
+    cases, scale = representative_cases(stage, clips, results, rankings, labels, evaluation)
+  File "scripts/retrieve_videos.py", line 228, in representative_cases
+    frame_heatmap(stage / file, case, matrix, q_times, c_times, scale)
+  File "scripts\retrieval_figures.py", line 126, in frame_heatmap
+    fill=heatmap_color(matrix[row, column], minimum, maximum))
+  File "<venv>/Lib/site-packages/PIL/ImageDraw.py", line 292, in rectangle
+    ink, fill = self._getink(outline, fill)
+  File "<venv>/Lib/site-packages/PIL/ImageDraw.py", line 136, in _getink
+    fill = self.draw.draw_ink(fill)
+TypeError: integer argument expected, got float
+SHA-256 verified: resources\downloads\visil-tensorflow-ckpt.zip
+Verified 3 extracted files in visil
+WARNING:tensorflow:From vendor/visil_tf/model/layers.py:9: The name tf.variable_scope is deprecated. Please use tf.compat.v1.variable_scope instead.
+
+WARNING:tensorflow:From vendor/visil_tf/model/layers.py:10: The name tf.get_variable is deprecated. Please use tf.compat.v1.get_variable instead.
+
+WARNING:tensorflow:From vendor/visil_tf/model/visil.py:47: The name tf.placeholder is deprecated. Please use tf.compat.v1.placeholder instead.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:From vendor/visil_tf/model/nets/vgg_preprocessing.py:249: to_float (from tensorflow.python.ops.math_ops) is deprecated and will be removed in a future version.
+Instructions for updating:
+Use `tf.cast` instead.
+WARNING:tensorflow:From vendor/visil_tf/model/nets/vgg_preprocessing.py:256: The name tf.rint is deprecated. Please use tf.math.rint instead.
+
+WARNING:tensorflow:From vendor/visil_tf/model/nets/vgg_preprocessing.py:256: to_int32 (from tensorflow.python.ops.math_ops) is deprecated and will be removed in a future version.
+Instructions for updating:
+Use `tf.cast` instead.
+WARNING:tensorflow:From vendor/visil_tf/model/nets/vgg_preprocessing.py:279: The name tf.image.resize_bilinear is deprecated. Please use tf.compat.v1.image.resize_bilinear instead.
+
+WARNING:tensorflow:From vendor/visil_tf/model/nets/resnet_utils.py:230: The name tf.GraphKeys is deprecated. Please use tf.compat.v1.GraphKeys instead.
+
+WARNING:tensorflow:From <venv>/Lib/site-packages/tensorflow_core/contrib/layers/python/layers/layers.py:1057: Layer.apply (from tensorflow.python.keras.engine.base_layer) is deprecated and will be removed in a future version.
+Instructions for updating:
+Please use `layer.__call__` method instead.
+WARNING:tensorflow:From vendor/visil_tf/model/visil.py:105: max_pooling2d (from tensorflow.python.layers.pooling) is deprecated and will be removed in a future version.
+Instructions for updating:
+Use keras.layers.MaxPooling2D instead.
+WARNING:tensorflow:From <venv>/Lib/site-packages/tensorflow_core/python/ops/resource_variable_ops.py:1630: calling BaseResourceVariable.__init__ (from tensorflow.python.ops.resource_variable_ops) with constraint is deprecated and will be removed in a future version.
+Instructions for updating:
+If using Keras pass *_constraint arguments to layers.
+WARNING:tensorflow:From scripts\verify_visil.py:30: The name tf.global_variables is deprecated. Please use tf.compat.v1.global_variables instead.
+
+WARNING:tensorflow:From vendor/visil_tf/model/visil.py:148: The name tf.global_variables_initializer is deprecated. Please use tf.compat.v1.global_variables_initializer instead.
+
+WARNING:tensorflow:From vendor/visil_tf/model/visil.py:74: The name tf.ConfigProto is deprecated. Please use tf.compat.v1.ConfigProto instead.
+
+WARNING:tensorflow:From vendor/visil_tf/model/visil.py:76: The name tf.Session is deprecated. Please use tf.compat.v1.Session instead.
+
+2026-11-29 03:49:03.212743: E tensorflow/stream_executor/cuda/cuda_driver.cc:318] failed call to cuInit: UNKNOWN ERROR (303)
+[INFO] Queries will NOT be loaded to the gpu
+[INFO] 274 layers loaded
+Q01: scored and verified 30 candidates
+Q02: scored and verified 30 candidates
+Q03: scored and verified 30 candidates
+Q04: scored and verified 30 candidates
+Q05: scored and verified 30 candidates
+Q06: scored and verified 30 candidates
+Q07: scored and verified 30 candidates
+Q08: scored and verified 30 candidates
+Q09: scored and verified 30 candidates
+Q10: scored and verified 30 candidates
+Top-3 hits 10/10 (100.0%)
+Scored 300 pairs in 1.554 s; full run 34.242 s

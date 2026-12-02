@@ -1,0 +1,166 @@
+{
+  "status": "passed",
+  "video_id": "AwmHb44_ouw",
+  "python": "3.12.14",
+  "packages": {
+    "numpy": "2.5.4",
+    "h5py": "3.16.0",
+    "opencv-python-headless": "5.1.0.95",
+    "PyYAML": "6.0.3",
+    "torch": "2.15.0+cpu"
+  },
+  "verified_resources": {
+    "tvsum/AwmHb44_ouw.mp4": {
+      "bytes": 19246027,
+      "sha256": "82ecca1de0363253060bb3c19e2f5dbd4080bfc0cd790db23c3e73ffd76a602f"
+    },
+    "tvsum/ydata-tvsum50-info.tsv": {
+      "bytes": 5484,
+      "sha256": "162e37e5d027d293d5e7877aa0b7fdac417a2e7c077b95a159334717202ea59d"
+    },
+    "features/eccv16_dataset_tvsum_google_pool5.h5": {
+      "bytes": 125126256,
+      "sha256": "ec9cbcc715887d30ba2ad46764cb810f07eb6d6241e96c0eac5fca51d398228b"
+    },
+    "checkpoints/tvsum.yml.0.pt": {
+      "bytes": 17315948,
+      "sha256": "78fdfe7e43809dc2f39a927f6797461854ca6f56669c02bfe99789d7d1ca89fc"
+    }
+  },
+  "video": {
+    "path": "tvsum/AwmHb44_ouw.mp4",
+    "width": 540,
+    "height": 360,
+    "fps_ratio": "30000/1001",
+    "fps": 29.97002997002997,
+    "metadata_frames": 10597,
+    "decoded_frames": 10597,
+    "duration_seconds": 353.58656666666667,
+    "first_frame_pts_seconds": 0.0,
+    "last_frame_pts_seconds": 353.5532,
+    "max_time_grid_error_seconds": 1.1368683772161603e-13,
+    "decode_seconds": 6.023
+  },
+  "features_and_mapping": {
+    "hdf5_path": "features/eccv16_dataset_tvsum_google_pool5.h5",
+    "tvsum_index_row": 1,
+    "title": "#1306 How to change tires for off road vehicles [Davidsfarm]",
+    "source_url": "https://www.youtube.com/watch?v=AwmHb44_ouw",
+    "hdf5_group": "video_1",
+    "unique_hdf5_frame_count_match": true,
+    "features_shape": [
+      707,
+      1024
+    ],
+    "features_dtype": "float32",
+    "features_all_finite": true,
+    "sample_stride_frames": 15,
+    "first_picks": [
+      0,
+      15,
+      30,
+      45,
+      60,
+      75
+    ],
+    "last_picks": [
+      10515,
+      10530,
+      10545,
+      10560,
+      10575,
+      10590
+    ],
+    "first_pick_pts_seconds": 0.0,
+    "last_pick_pts_seconds": 353.353,
+    "last_pick_span_frames": 7,
+    "hdf5_frames": 10597,
+    "segments": 71,
+    "first_segment_inclusive": [
+      0,
+      32
+    ],
+    "last_segment_inclusive": [
+      9600,
+      10596
+    ],
+    "segment_lengths_sum": 10597,
+    "segment_length_range": [
+      21,
+      997
+    ],
+    "user_summary_shape": [
+      20,
+      10597
+    ]
+  },
+  "evaluation_split": {
+    "fold": 0,
+    "key": "../datasets/eccv16_dataset_tvsum_google_pool5.h5/video_1",
+    "train_videos": 40,
+    "test_videos": 10,
+    "in_test_keys": true,
+    "in_train_keys": false
+  },
+  "frame_budget": {
+    "proportion": 0.15,
+    "maximum_frames": 1589,
+    "duration_at_source_fps_seconds": 53.01963333333333
+  },
+  "forward_pass": {
+    "source_commit": "1804176e2e8b57846beb063667448982273fca89",
+    "checkpoint": "checkpoints/tvsum.yml.0.pt",
+    "device": "cpu",
+    "cpu_threads": 4,
+    "configuration": {
+      "base_model": "attention",
+      "num_feature": 1024,
+      "num_hidden": 128,
+      "num_head": 8
+    },
+    "load": "weights_only=True, strict=True",
+    "state_dict_tensors": 16,
+    "parameters": 4328324,
+    "input_shape": [
+      1,
+      707,
+      1024
+    ],
+    "importance_shape": [
+      707
+    ],
+    "importance_range": [
+      0.17930258810520172,
+      0.43677517771720886
+    ],
+    "centerness_shape": [
+      707
+    ],
+    "centerness_range": [
+      0.19751422107219696,
+      0.354705810546875
+    ],
+    "offsets_shape": [
+      707,
+      2
+    ],
+    "offsets_range_sample_steps": [
+      7.252574443817139,
+      18.4455623626709
+    ],
+    "score_shape": [
+      707
+    ],
+    "score_range": [
+      0.3477752208709717,
+      0.9999998807907104
+    ],
+    "proposal_bounds_shape": [
+      707,
+      2
+    ],
+    "score_and_offset_formulas_match": true,
+    "forward_and_predict_seconds": 0.323
+  },
+  "elapsed_seconds": 7.464
+}

@@ -1,0 +1,15 @@
+SHA-256 verified: resources\downloads\tvsum50_ver_1_1.tgz
+Verified 53 extracted files in tvsum
+Fully decoded 50 TVSum source videos
+Verified Q01 and C01, C11, C21
+Verified Q02 and C02, C12, C22
+Verified Q03 and C03, C13, C23
+Verified Q04 and C04, C14, C24
+Verified Q05 and C05, C15, C25
+Verified Q06 and C06, C16, C26
+Verified Q07 and C07, C17, C27
+Verified Q08 and C08, C18, C28
+Verified Q09 and C09, C19, C29
+Verified Q10 and C10, C20, C30
+Created 10 queries, 30 candidates, 300 labels and 460 samples
+{'visual_match': 10, 'different_source': 280, 'same_source_nonoverlap': 10}

@@ -1,0 +1,98 @@
+missing.mp4 rejected (exit 1)
+Query video file does not exist or is not a file: .query-test-61orzn3r/missing.mp4
+corrupted.mp4 rejected (exit 1)
+Could not decode query video corrupted.mp4. FFmpeg reported:
+FFmpeg exited with code 1
+[mov,mp4,m4a,3gp,3g2,mj2 @ 000001d9492fc400] Format mov,mp4,m4a,3gp,3g2,mj2 detected only with low score of 1, misdetection possible!
+
+[mov,mp4,m4a,3gp,3g2,mj2 @ 000001d9492fc400] moov atom not found
+
+.query-test-61orzn3r/corrupted.mp4: Invalid data found when processing input
+two_seconds.mp4 rejected (exit 1)
+Invalid query video. It needs at least 4 actual sampled frames at approximately 1 FPS. .query-test-61orzn3r/two_seconds.mp4: decoded only 2 frames at approximately 1 FPS
+
+Command: python -B scripts/retrieve_videos.py --query .query-test-2grv5p9z\Q05_trimmed.mp4 --no-show
+SHA-256 verified: resources\downloads\visil-tensorflow-ckpt.zip
+Verified 3 extracted files in visil
+[INFO] Queries will NOT be loaded to the gpu
+[INFO] 274 layers loaded
+Query provided 8 sampled frames; extracted features for the query.
+1. C05  0.936606228
+2. C16  -0.659798861
+3. C25  -0.747416556
+Scored 30 candidates in a 24.300 s run
+Top-3 figure saved to results\step3\individual_top3.png
+2026-11-29 03:50:36.239534: E tensorflow/stream_executor/cuda/cuda_driver.cc:318] failed call to cuInit: UNKNOWN ERROR (303)
+
+Command: python -B scripts/retrieve_videos.py --query .query-test-2grv5p9z\C01_remux.mkv
+SHA-256 verified: resources\downloads\visil-tensorflow-ckpt.zip
+Verified 3 extracted files in visil
+[INFO] Queries will NOT be loaded to the gpu
+[INFO] 274 layers loaded
+Query provided 12 sampled frames; reused C01 features.
+Excluded identical candidates: C01
+1. C02  -0.851134956
+2. C29  -0.929153621
+3. C09  -0.929936171
+Scored 29 candidates in a 20.185 s run
+Top-3 figure saved to results\step3\individual_top3.png
+2026-11-29 03:51:00.551334: E tensorflow/stream_executor/cuda/cuda_driver.cc:318] failed call to cuInit: UNKNOWN ERROR (303)
+Could not open the result viewer: [WinError 5] Access is denied: 'results/step3/individual_top3.png'. Open results/step3/individual_top3.png directly.
+
+Verified fresh query inference, cached gallery, remux self-exclusion, rankings and figure files
+SHA-256 verified: resources\downloads\visil-tensorflow-ckpt.zip
+Verified 3 extracted files in visil
+WARNING:tensorflow:From vendor/visil_tf/model/layers.py:9: The name tf.variable_scope is deprecated. Please use tf.compat.v1.variable_scope instead.
+
+WARNING:tensorflow:From vendor/visil_tf/model/layers.py:10: The name tf.get_variable is deprecated. Please use tf.compat.v1.get_variable instead.
+
+WARNING:tensorflow:From vendor/visil_tf/model/visil.py:47: The name tf.placeholder is deprecated. Please use tf.compat.v1.placeholder instead.
+
+WARNING:tensorflow:
+The TensorFlow contrib module will not be included in TensorFlow 2.0.
+For more information, please see:
+  * https://github.com/tensorflow/community/blob/master/rfcs/20180907-contrib-sunset.md
+  * https://github.com/tensorflow/addons
+  * https://github.com/tensorflow/io (for I/O related ops)
+If you depend on functionality not listed there, please file an issue.
+
+WARNING:tensorflow:From vendor/visil_tf/model/nets/vgg_preprocessing.py:249: to_float (from tensorflow.python.ops.math_ops) is deprecated and will be removed in a future version.
+Instructions for updating:
+Use `tf.cast` instead.
+WARNING:tensorflow:From vendor/visil_tf/model/nets/vgg_preprocessing.py:256: The name tf.rint is deprecated. Please use tf.math.rint instead.
+
+WARNING:tensorflow:From vendor/visil_tf/model/nets/vgg_preprocessing.py:256: to_int32 (from tensorflow.python.ops.math_ops) is deprecated and will be removed in a future version.
+Instructions for updating:
+Use `tf.cast` instead.
+WARNING:tensorflow:From vendor/visil_tf/model/nets/vgg_preprocessing.py:279: The name tf.image.resize_bilinear is deprecated. Please use tf.compat.v1.image.resize_bilinear instead.
+
+WARNING:tensorflow:From vendor/visil_tf/model/nets/resnet_utils.py:230: The name tf.GraphKeys is deprecated. Please use tf.compat.v1.GraphKeys instead.
+
+WARNING:tensorflow:From <venv>/Lib/site-packages/tensorflow_core/contrib/layers/python/layers/layers.py:1057: Layer.apply (from tensorflow.python.keras.engine.base_layer) is deprecated and will be removed in a future version.
+Instructions for updating:
+Please use `layer.__call__` method instead.
+WARNING:tensorflow:From vendor/visil_tf/model/visil.py:105: max_pooling2d (from tensorflow.python.layers.pooling) is deprecated and will be removed in a future version.
+Instructions for updating:
+Use keras.layers.MaxPooling2D instead.
+WARNING:tensorflow:From <venv>/Lib/site-packages/tensorflow_core/python/ops/resource_variable_ops.py:1630: calling BaseResourceVariable.__init__ (from tensorflow.python.ops.resource_variable_ops) with constraint is deprecated and will be removed in a future version.
+Instructions for updating:
+If using Keras pass *_constraint arguments to layers.
+WARNING:tensorflow:From scripts\verify_visil.py:30: The name tf.global_variables is deprecated. Please use tf.compat.v1.global_variables instead.
+
+WARNING:tensorflow:From vendor/visil_tf/model/visil.py:148: The name tf.global_variables_initializer is deprecated. Please use tf.compat.v1.global_variables_initializer instead.
+
+WARNING:tensorflow:From vendor/visil_tf/model/visil.py:74: The name tf.ConfigProto is deprecated. Please use tf.compat.v1.ConfigProto instead.
+
+WARNING:tensorflow:From vendor/visil_tf/model/visil.py:76: The name tf.Session is deprecated. Please use tf.compat.v1.Session instead.
+
+2026-11-29 03:52:03.306889: E tensorflow/stream_executor/cuda/cuda_driver.cc:318] failed call to cuInit: UNKNOWN ERROR (303)
+[INFO] Queries will NOT be loaded to the gpu
+[INFO] 274 layers loaded
+Query provided 12 sampled frames; reused C01 features.
+Excluded identical candidates: C01
+1. C02  -0.851134956
+2. C29  -0.929153621
+3. C09  -0.929936171
+Scored 29 candidates in a 19.194 s run
+Top-3 figure saved to results\step3\individual_top3.png
+Requested the default image viewer.
